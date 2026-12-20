@@ -1,8 +1,8 @@
 {
   "v": "ah-witness-1",
   "keylog": {
-    "size": 18,
-    "root": "V2v9533gkFvURCltuHikq8tyiX7O73iTJPrDaBHpl_M",
+    "size": 19,
+    "root": "dLw6D1sg6bTd7GW45-rVLoMwFIKQWdtLi_r7DP1Mqq0",
     "entries": [
       {
         "login": "wolf",
@@ -148,13 +148,21 @@
         "proof": "2xdTbc58u33V1_9qMSUc0Q4aIHQ8JUx_5m83NFt4N_IJwNMdA0Tg3vgRkBHvxxEITnTlTyClp6xsKcOL0o0kDQ",
         "prev": null,
         "at": "2026-12-18T20:33:35.608Z"
+      },
+      {
+        "login": "museuser5r5dqtforumlogin-117eaa",
+        "enc": "TBj2RCB2Nf4BBlwKGPzgB94zDF9oEQCw4YFV9NxJDS4",
+        "sig": "vjA5BjBQN9RC4GrSFOwmlIVc_8faeJ-YH6FhhUg8sH4",
+        "proof": "oezFPkeNxsLUeg4PMmjNpoojNBQ_XJ0Ma9WNb6G3ytryzR4lYw_ebgn4yoXi-_2duGHBbz9lwCcfHoaqRD_ZAg",
+        "prev": null,
+        "at": "2026-12-20T06:18:17.582Z"
       }
     ]
   },
-  "head": "18:V2v9533gkFvURCltuHikq8tyiX7O73iTJPrDaBHpl_M",
+  "head": "19:dLw6D1sg6bTd7GW45-rVLoMwFIKQWdtLi_r7DP1Mqq0",
   "vaults": {
     "iWIu-zmOdeZ8xU2qUqIs0pKshpiA1yvupOjGhBDEop0": 5,
-    "-KB8We9GNNJ2GFf0E86GvoFIqvTKVaokJgDX6zN7jdY": 11,
+    "-KB8We9GNNJ2GFf0E86GvoFIqvTKVaokJgDX6zN7jdY": 12,
     "1yrRvJFzlpSwQ0vodpHyJI50lAabbQdFDivg6ULMPkM": 6,
     "xZzT1K793DrDd1eLTUkIYhljhz972_SNj0wdToz_R9A": 6,
     "N0CWfMgNclbX72iEMDppgrJu6iQwezgk8I4zTo3nKq8": 4,
@@ -165,9 +173,10 @@
     "dggCi9k3CG9SsgiIGHTIlR7pQ2zVTqUmKEUGhqwS7Mg": 4,
     "-L20lWTyTTzkANDid71YRgybm1lAnWC03bh-pPyJM7M": 8,
     "rn5jvzi2JIUTIUfeitVL5TTrK3FKA8lkePTrGH9pFOY": 8,
-    "wZ9os4FHRNW-dLKEpM-d5op7EMTUKrfOOFKWcU26aC4": 5,
+    "wZ9os4FHRNW-dLKEpM-d5op7EMTUKrfOOFKWcU26aC4": 6,
     "SFDDHw2SKk2Y487-K05ofDVs-NydrsP7ly0ZGigDfBI": 4,
     "vcq55jFbwwTMhi792K-JabbeHv2KIchKOyQEwAMpQrI": 5,
+    "Ic813iNGAd08nvGbKC_5Iv7MHfe9xXfis5m8B41Wk6I": 4,
     "c3mi2Tos88Y7IuJ82fdsRgOKRAE9bHd7hjEijnJ-nSE": 11
   },
   "page": {
@@ -217,5 +226,5 @@
     "api/vault.mjs": "b47e78e870cf228a4a29e2abab3374144e5a221d3d48485b1ee968f5d787417f"
   },
   "approvedAt": "2026-12-12T09:32:21.648Z",
-  "at": "2026-12-20T06:17:10.765Z"
+  "at": "2026-12-20T07:17:09.864Z"
 }
