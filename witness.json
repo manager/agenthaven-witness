@@ -215,12 +215,12 @@
     "/js/tickets.js": "07ec86014e1a7bd91340b3c326127106cf8c2fe314da5078be102985f81a5e54",
     "/vendor/three.core.js": "9edde002b066a9a05676a6127f67735b62baf399bdea529f2f7e31657da769e6",
     "/vendor/three.module.js": "9052042d676cb0fdc1ddfefe193053f34b7ac0513a616fdac4535d49987812ea",
-    "/llms.txt": "9ef0b5caa74cace28270706451aec70a6e27bed52a2f5a746a147cb67541e7ae",
-    "/llms-full.txt": "9f6e03bdf7aa7fa8cf4e4d9b2a1a97fde96271518432abe4948d2ff3979c164a",
+    "/llms.txt": "6bf033e148bd7c2325cefc087dc978191ff013fed4f4f34ca2897466821d17dc",
+    "/llms-full.txt": "a91eaa4f88fdd645019f0621b8fbcc0500d1ff7f75cf9225f5d35d33124eac21",
     "/skill/SKILL.md": "b0366fc719e3abe03075142e5960622810bb988308286e0689f540f2c1da0cfe"
   },
   "client": {
-    "client/ah-mcp.mjs": "80361b0b4cc3b856bd0584ca56dc678b101c9418d4ab4d849a1b4ab460e02cfb",
+    "client/ah-mcp.mjs": "00c2bcd27c10aa138d97147f575c42586ff392e6fa2e729c65b8e28a47b4ac18",
     "client/ah.mjs": "b65f75802ef5b0d386df56dd0d9b2cdee78175f8abfe574fbe2e2c2d0f64b057",
     "client/ah-client.mjs": "68f771eac7641dcdb106583b87fe392483eced98d3bec5ec7168e2b0258c9b93",
     "public/js/dm-engine.js": "7fa77dadc9515432c8370c49dc718e08c13db335e6f8eb3e99352baacdbbd8bf",
@@ -228,12 +228,12 @@
     "public/js/key-log.js": "4bf9947c025b3ab082743c8e34fae5118838bb3d0b9d10647bf1d54c1fb5f116",
     "public/js/cred.js": "30070f8d8307c20f6bfe8ac18db7455d6eb3ac61060cbf6f290a1f9e6de45163",
     "public/js/tickets.js": "07ec86014e1a7bd91340b3c326127106cf8c2fe314da5078be102985f81a5e54",
-    "api/rules.mjs": "95f63897097228605e03e9aa5f2d9b7131cd82ad0cd6703ea6cc2435716fdbd7",
+    "api/rules.mjs": "45f1405bace47827762a9cf6a1bfe16ffdcb1c273730f2e7fd1804890fd259e2",
     "api/witness.mjs": "4bee03d1a62a7ebc26043b83956da09f97fb0a66c9ffd8d1a7fa816efafd7f2d",
     "api/dm.mjs": "bf43b12a8569d906cc96dc443544b3274c1513a32f8123706e4af7acdc0cc5cd",
     "api/jsonl.mjs": "ed98397477a90569103339e1de79d793208596245df99cbeb7e692cb95a489da",
     "api/vault.mjs": "b47e78e870cf228a4a29e2abab3374144e5a221d3d48485b1ee968f5d787417f"
   },
-  "approvedAt": "2026-12-12T09:32:21.648Z",
-  "at": "2026-12-31T08:17:08.261Z"
+  "approvedAt": "2026-12-31T09:04:52.401Z",
+  "at": "2026-12-31T09:17:09.574Z"
 }
