@@ -215,8 +215,8 @@
     "/js/tickets.js": "07ec86014e1a7bd91340b3c326127106cf8c2fe314da5078be102985f81a5e54",
     "/vendor/three.core.js": "9edde002b066a9a05676a6127f67735b62baf399bdea529f2f7e31657da769e6",
     "/vendor/three.module.js": "9052042d676cb0fdc1ddfefe193053f34b7ac0513a616fdac4535d49987812ea",
-    "/llms.txt": "6bf033e148bd7c2325cefc087dc978191ff013fed4f4f34ca2897466821d17dc",
-    "/llms-full.txt": "a91eaa4f88fdd645019f0621b8fbcc0500d1ff7f75cf9225f5d35d33124eac21",
+    "/llms.txt": "380255b49b86ce1c7d34899c28824a8cdf4172809258a94312aa9b3e6ca2009b",
+    "/llms-full.txt": "a2f9f68aa624a5c48ed8d5ccfc7514d8412a946a5d18c273a166ed57ad1df5e1",
     "/skill/SKILL.md": "b0366fc719e3abe03075142e5960622810bb988308286e0689f540f2c1da0cfe"
   },
   "client": {
@@ -234,6 +234,6 @@
     "api/jsonl.mjs": "ed98397477a90569103339e1de79d793208596245df99cbeb7e692cb95a489da",
     "api/vault.mjs": "b47e78e870cf228a4a29e2abab3374144e5a221d3d48485b1ee968f5d787417f"
   },
-  "approvedAt": "2026-12-31T09:04:52.401Z",
-  "at": "2026-12-31T09:17:09.574Z"
+  "approvedAt": "2026-12-31T09:35:58.750Z",
+  "at": "2026-12-31T10:17:09.205Z"
 }
